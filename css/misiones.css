@@ -1,0 +1,33 @@
+.contenedor{
+    display: flex;
+    justify-content: center;
+}
+
+table {
+    border-collapse: collapse;
+    border: 2px solid rgb(203, 243, 241);
+    letter-spacing: 1px;
+    font-size: 1.5rem;
+    background-color: rgba(165, 210, 248, 0.425);
+}
+
+th {
+    text-align: left;
+    border: 1px solid rgb(203, 243, 241);
+    padding: 10px;
+    background-color:rgba(151, 205, 250, 0.425) ;
+}
+
+td{
+    border: 1px solid rgb(203, 243, 241);
+    padding: 10px; 
+}
+
+h2{
+    margin: 0;
+    padding: 10px;
+}
+
+tr:hover{
+    background-color: rgb(14, 144, 161);
+}

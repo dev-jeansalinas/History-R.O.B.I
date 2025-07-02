@@ -1,0 +1,35 @@
+.subtitulo {
+    margin: 15px;
+    padding: 0;
+}
+
+.titulo-interno {
+    font-size: 1.5em;
+    padding: 20px;
+}
+
+.contenedor {
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.imagen {
+    float: right;
+    margin: 0 0 20px 10px;
+    max-width: 20%;
+    height: auto;
+}
+
+.imagen2 {
+    float: left;
+    margin: 0 10px 10px 0;
+    max-width: 22%;
+    height: auto;
+}
+.imagen3{
+    max-width: 17%;
+}
+p{
+    font-size: 1.6rem;
+}

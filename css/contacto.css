@@ -1,0 +1,41 @@
+.contenedor {
+    background-color: rgba(54, 54, 54, 0.493);
+    border-radius: 10px;
+    margin: 10px 0;
+    padding: 20px;
+    width: 50%;
+    position: relative;
+    left: 25%;
+}
+
+input[type='text'],
+input[type='email'],
+select,
+textArea{
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid rgb(16, 149, 167);
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+input:focus, textarea{
+    background-color: rgb(212, 238, 238);
+}
+
+input[type='submit']{
+    width: 50%;
+    background-color: cadetblue;
+    color: white;
+    padding: 15px 10px;
+    margin: 20px 0;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    position: relative;
+    left: 25%;
+}
+input[type='submit']:hover{
+    background-color: rgb(85, 121, 122);
+}

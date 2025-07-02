@@ -1,0 +1,32 @@
+body{
+    overflow: hidden;
+}
+.de-lado {
+    float: left;
+    height: autopx;
+    width: auto;
+    border: 1px solid honeydew;
+    margin-top: 4px;
+}
+
+.centrado {
+    display: flex;
+    justify-content: center;
+}
+
+.galeria {
+    margin: 5px;
+    border: 1px solid honeydew;
+    float: left;
+    width: 24vw;
+}
+
+div.galeria img{
+    width: 100%;
+    height: auto;
+}
+
+.descripcion {
+    padding: 15px;
+    text-align: center;
+}
